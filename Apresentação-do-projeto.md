@@ -1,4 +1,4 @@
-# GMG Reads
+# GMG READS
 A seguinte documentação serve como parte avaliativa da matéria de Engenharia de Software da FCI - 1°/2021 ministrada pelo professor Calebe de Paula Bianchini.
 
 ## Sobre o projeto
