@@ -1,4 +1,4 @@
-## Desenvolvedores
+## Desenvolvedoras
 
 * [Gabriella Silveira Braz](https://github.com/gabisbraz) - 10402554
  
