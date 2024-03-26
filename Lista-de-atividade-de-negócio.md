@@ -1,8 +1,8 @@
-# CASOS DE USO
+# Casos de Uso
 
 ![image](https://github.com/gabisbraz/GMG-READS/assets/96640975/3dd6826f-eda3-4102-84cc-9647e05579b7)
 
-# ATORES
+# Atores
 
 ## Cliente
  - Indivíduo que utilizará o sistema para compra de livros e controle de leituras.
