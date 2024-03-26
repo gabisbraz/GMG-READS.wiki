@@ -4,7 +4,7 @@
 
 # ATORES
 
-### Cliente
+## Cliente
  - Indivíduo que utilizará o sistema para compra de livros e controle de leituras.
  - Faz o cadastro, informando dados pessoais.
  - Faz o pagamento.
@@ -12,10 +12,10 @@
  - Modifica informações do perfil.
  - Avalia livros com nota e comentários.
  - Agrupa os livros em diferentes categorias.
-### Autor
+## Autor
  - Responsável por publicar novos livros (de sua autoria).
  - Pode realizar todas as ações de uma conta cliente
-### Instituição financeira
+## Instituição financeira
  - Responsável pelo método de pagamento do cliente e o pagamento do autor.
-### Logística
+## Logística
  - Fornece dados sobre estoque e é responsável pelas etapas, desde a disponibilidade do livro até o transporte dele ao cliente.
