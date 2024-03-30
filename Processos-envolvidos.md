@@ -5,25 +5,25 @@
 </p>
 
 ## AFILIAR CLIENTE
-- Descreve o processo pelo qual um novo usuário se registra e cria uma conta na plataforma. Isso pode envolver preencher um formulário de registro, fornecer informações pessoais, como nome e endereço de e-mail, e possivelmente concordar com os termos de serviço da plataforma antes de poder acessar todos os recursos disponíveis.
+- Descreve o processo pelo qual um novo usuário se registra e cria uma conta na plataforma. Isso pode envolver preencher um formulário de registro, fornecer informações pessoais, como nome e endereço de e-mail, para finalmente poder acessar todos os recursos disponíveis.
 <p align="center">
 <img width="465" alt="image" src="https://github.com/gabisbraz/GMG-READS/assets/96640975/8d58eec9-3a9b-4c38-be65-d219bc4b1a9c">
 </p>
 
 ## PUBLICAR LIVRO
-- Descreve os passos que um cliente segue para selecionar e comprar um livro na loja virtual. Isso inclui pesquisar por livros, adicionar itens ao carrinho, inserir informações de pagamento e endereço de entrega e, finalmente, confirmar o pedido.
+- Descreve o processo pelo qual um autor envia um novo livro para ser disponibilizado na plataforma. Isso inclui etapas como fornecer informações sobre o livro (título, autor, sinopse, IBSN...) e finalmente tornar o livro disponível para compra na loja virtual.
 <p align="center">
 <img width="455" alt="image" src="https://github.com/gabisbraz/GMG-READS/assets/96640975/52bbd7fb-4a7d-47fd-b0b7-4a23de2c80fa">
 </p>
 
 ## ADICIONAR LIVRO EM PRATELEIRAS
-- Demonstra como um usuário pode organizar sua coleção pessoal de livros na plataforma. Isso pode incluir procurar o livro desejado, selecionar a opção de adicionar à estante, e possivelmente categorizar o livro em diferentes listas, como "Lidos", "Para Ler" ou "Favoritos".
+- Demonstra como um usuário pode organizar sua coleção pessoal de livros na plataforma. Isso pode incluir procurar o livro desejado, selecionar a opção de adicionar à estante, e categorizar o livro em diferentes listas, como "Lidos", "Para Ler" e "Lendo".
 <p align="center">
 <img width="455" alt="image" src="https://github.com/gabisbraz/GMG-READS/assets/96640975/64965156-545a-4c2d-a1a8-39435ebb2426">
 </p>
 
 ## AVALIAR LIVRO
-- Descreve o processo pelo qual um usuário pode dar uma avaliação e escrever uma resenha sobre um livro que tenha lido. Isso pode envolver encontrar o livro na plataforma, selecionar uma pontuação de avaliação, escrever um comentário opcional e enviar a avaliação para ser exibida publicamente.
+- Descreve o processo pelo qual um usuário pode dar uma avaliação e escrever uma resenha sobre um livro que tenha lido. Isso pode envolver encontrar o livro na plataforma, selecionar uma pontuação de avaliação, escrever um comentário e enviar a avaliação para ser exibida publicamente.
 <p align="center">
 <img width="455" alt="image" src="https://github.com/gabisbraz/GMG-READS/assets/96640975/2b34f14e-085a-4c22-8966-41187fbca860">
 </p>
