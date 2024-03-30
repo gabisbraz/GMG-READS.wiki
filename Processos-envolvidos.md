@@ -19,18 +19,18 @@
 ## ADICIONAR LIVRO EM PRATELEIRAS
 - Demonstra como um usuário pode organizar sua coleção pessoal de livros na plataforma. Isso pode incluir procurar o livro desejado, selecionar a opção de adicionar à estante, e possivelmente categorizar o livro em diferentes listas, como "Lidos", "Para Ler" ou "Favoritos".
 <p align="center">
-![image](https://github.com/gabisbraz/GMG-READS/assets/96640975/64965156-545a-4c2d-a1a8-39435ebb2426)
+<img width="455" alt="image" src="https://github.com/gabisbraz/GMG-READS/assets/96640975/64965156-545a-4c2d-a1a8-39435ebb2426">
 </p>
 
 ## AVALIAR LIVRO
 - Descreve o processo pelo qual um usuário pode dar uma avaliação e escrever uma resenha sobre um livro que tenha lido. Isso pode envolver encontrar o livro na plataforma, selecionar uma pontuação de avaliação, escrever um comentário opcional e enviar a avaliação para ser exibida publicamente.
 <p align="center">
-![image](https://github.com/gabisbraz/GMG-READS/assets/96640975/2b34f14e-085a-4c22-8966-41187fbca860)
+<img width="455" alt="image" src="https://github.com/gabisbraz/GMG-READS/assets/96640975/2b34f14e-085a-4c22-8966-41187fbca860">
 </p>
 
 ## CANCELAR PEDIDO
 - Mostra o fluxo de ações que um cliente pode seguir para cancelar um pedido de livro que já foi feito. Isso envolve verificar o status do pedido, entrar em contato com o suporte ao cliente, solicitar o cancelamento e garantir o reembolso em crédito na loja.
 <p align="center">
-![image](https://github.com/gabisbraz/GMG-READS/assets/96640975/e677851e-e708-403c-9568-08d05e85efea)
+<img width="455" alt="image" src="https://github.com/gabisbraz/GMG-READS/assets/96640975/e677851e-e708-403c-9568-08d05e85efea">
 </p>
 
