@@ -12,7 +12,7 @@
 
 * Gabriella
  
-   Sou estudante de Ciência da Computação na Universidade Presbiteriana Mackenzie, e atualmente estou no 5° semestre. Sempre gostei muito de tecnologia, então escolher o curso foi uma decisão fácil. Embora minha área preferida seja back-end e ame programar em Python e Java, tenho experiência com JavaScript, Angular, CSS e HTML. Já tive a oportunidade de realizer um estágio em Engenharia de Software na RBR Asset, onde participei do processo de criação de 3 softwares internos para a empresa. Atualmente sou estágiaria na área de Data & Analytics no Itaú. Gosto muito de dançar, ler, programar e descobrir novas séries.
+   Sou estudante de Ciência da Computação na Universidade Presbiteriana Mackenzie, e atualmente estou no 5° semestre. Sempre gostei muito de tecnologia, então escolher o curso foi uma decisão fácil. Embora minha área preferida seja back-end e ame programar em Python e Java, tenho experiência com C, Rust, JavaScript, CSS e HTML. Já tive a oportunidade de realizer um estágio em Engenharia de Software na RBR Asset, onde participei do processo de criação de 3 softwares internos para a empresa. Atualmente sou estágiaria na área de Data & Analytics no Itaú. Gosto muito de dançar, ler, programar e descobrir novas séries.
 
 * Giovana
 
