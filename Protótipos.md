@@ -9,7 +9,7 @@ Tela de detalhes de um livro selecionado
 ## Estantes de livros
 Tela da visualização das estantes do usuário
 <p align="center">
-<img width="350" alt="image" src="https://github.com/gabisbraz/GMG-READS/assets/103691965/82e39868-2063-427a-a3e2-bcbc1683d3bb">
+<img width="650" alt="image" src="https://github.com/gabisbraz/GMG-READS/assets/103691965/0e065062-7b35-4b9f-b1d1-1a32929b883b">
 </p>
 
 ## Carrinho de compras
