@@ -26,13 +26,12 @@
 ## Avaliar livro
 - Descreve o processo pelo qual um usuário pode dar uma avaliação e escrever uma resenha sobre um livro que tenha lido. Isso pode envolver encontrar o livro na plataforma, selecionar uma pontuação de avaliação, escrever um comentário e enviar a avaliação para ser exibida publicamente.
 <p align="center">
-<img alt="image" src="https://github.com/gabisbraz/GMG-READS/assets/103691965/ff419204-719f-403a-9e4a-9eb1c59f3762">
+<img width="700" alt="image" src="https://github.com/gabisbraz/GMG-READS/assets/103691965/5273f655-139b-4c88-8e54-14d89addf976">
 </p>
-
 
 ## Cancelar pedido
 - Mostra o fluxo de ações que um cliente pode seguir para cancelar um pedido de livro que já foi feito. Isso envolve verificar o status do pedido, entrar em contato com o suporte ao cliente, solicitar o cancelamento e garantir o reembolso em crédito na loja.
 <p align="center">
-<img alt="image" src="https://github.com/gabisbraz/GMG-READS/assets/96640975/6567e7c0-ccc7-43e9-858f-3708398f8766">
+<img width="800" alt="image" src="https://github.com/gabisbraz/GMG-READS/assets/96640975/6567e7c0-ccc7-43e9-858f-3708398f8766">
 </p>
 
