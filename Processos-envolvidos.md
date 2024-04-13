@@ -1,38 +1,38 @@
 ## Realizar pedido
 - Descreve o processo pelo qual um autor envia um novo livro para ser disponibilizado na plataforma. Isso inclui etapas como fornecer informações sobre o livro (título, autor, sinopse, ISBN...) e finalmente torna-lo disponível para compra na loja virtual.
 <p align="center">
-<img width="427" alt="image" src="https://github.com/gabisbraz/GMG-READS/assets/96640975/9e1c9386-3c23-4a18-82b8-7ca952d36904">
+<img alt="image" src="https://github.com/gabisbraz/GMG-READS/assets/96640975/9e1c9386-3c23-4a18-82b8-7ca952d36904">
 </p>
 
 
 ## Afiliar cliente
 - Descreve o processo pelo qual um novo usuário se registra e cria uma conta na plataforma. Isso pode envolver preencher um formulário de registro, fornecer informações pessoais, como nome e endereço de e-mail, para finalmente poder acessar todos os recursos disponíveis.
 <p align="center">
-<img width="465" alt="image" src="https://github.com/gabisbraz/GMG-READS/assets/103691965/6808910b-91cf-460a-9520-4419039a9589">
+<img alt="image" src="https://github.com/gabisbraz/GMG-READS/assets/103691965/6808910b-91cf-460a-9520-4419039a9589">
 </p>
 
 ## Publicar livro
 - Descreve o processo pelo qual um autor envia um novo livro para ser disponibilizado na plataforma. Isso inclui etapas como fornecer informações sobre o livro (título, autor, sinopse, IBSN...) e finalmente tornar o livro disponível para compra na loja virtual.
 <p align="center">
-<img width="455" alt="image" src="https://github.com/gabisbraz/GMG-READS/assets/96640975/52bbd7fb-4a7d-47fd-b0b7-4a23de2c80fa">
+<img alt="image" src="https://github.com/gabisbraz/GMG-READS/assets/96640975/52bbd7fb-4a7d-47fd-b0b7-4a23de2c80fa">
 </p>
 
 ## Adicionar livro na estante
 - Demonstra como um usuário pode organizar sua coleção pessoal de livros na plataforma. Isso pode incluir procurar o livro desejado, selecionar a opção de adicionar à estante, e categorizar o livro em diferentes listas, como "Lidos", "Para Ler" e "Lendo".
 <p align="center">
-<img width="455" alt="image" src="https://github.com/gabisbraz/GMG-READS/assets/103691965/073d652b-fca1-40db-82dc-9bdb9cc7f42e">
+<img alt="image" src="https://github.com/gabisbraz/GMG-READS/assets/103691965/073d652b-fca1-40db-82dc-9bdb9cc7f42e">
 </p>
 
 ## Avaliar livro
 - Descreve o processo pelo qual um usuário pode dar uma avaliação e escrever uma resenha sobre um livro que tenha lido. Isso pode envolver encontrar o livro na plataforma, selecionar uma pontuação de avaliação, escrever um comentário e enviar a avaliação para ser exibida publicamente.
 <p align="center">
-<img width="455" alt="image" src="https://github.com/gabisbraz/GMG-READS/assets/103691965/ff419204-719f-403a-9e4a-9eb1c59f3762">
+<img alt="image" src="https://github.com/gabisbraz/GMG-READS/assets/103691965/ff419204-719f-403a-9e4a-9eb1c59f3762">
 </p>
 
 
 ## Cancelar pedido
 - Mostra o fluxo de ações que um cliente pode seguir para cancelar um pedido de livro que já foi feito. Isso envolve verificar o status do pedido, entrar em contato com o suporte ao cliente, solicitar o cancelamento e garantir o reembolso em crédito na loja.
 <p align="center">
-<img width="455" alt="image" src="https://github.com/gabisbraz/GMG-READS/assets/96640975/6567e7c0-ccc7-43e9-858f-3708398f8766">
+<img alt="image" src="https://github.com/gabisbraz/GMG-READS/assets/96640975/6567e7c0-ccc7-43e9-858f-3708398f8766">
 </p>
 
