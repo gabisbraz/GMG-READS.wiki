@@ -19,7 +19,7 @@
 ## Adicionar livro na estante
 - Demonstra como um usuário pode organizar sua coleção pessoal de livros na plataforma. Isso pode incluir procurar o livro desejado, selecionar a opção de adicionar à estante, e categorizar o livro em diferentes listas, como "Lidos", "Para Ler" e "Lendo".
 <p align="center">
-<img width="455" alt="image" src="https://github.com/gabisbraz/GMG-READS/assets/103691965/e2350e26-be0e-467b-851b-d86a3aca4562">
+<img width="455" alt="image" src="https://github.com/gabisbraz/GMG-READS/assets/103691965/c288e3a5-0457-4cec-b2f6-de8c0ba8647d">
 </p>
 
 ## Avaliar livro
