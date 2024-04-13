@@ -1,5 +1,10 @@
 Protótipos
 
+## Sign In e Sign Up
+<p align="center">
+<img width="582" alt="image" src="https://github.com/gabisbraz/GMG-READS/assets/96640975/2d46ad9e-a936-4552-ba9c-b21b34b19c39">
+</p>
+
 ## Detalhes de um livro
 Tela de detalhes de um livro selecionado
 <p align="center">
