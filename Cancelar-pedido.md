@@ -1,6 +1,9 @@
 Maria Julia de Pádua - 10400630
 ---
-##### Protótipo do processo de negócio cancelar pedido
+Protótipo do processo de negócio cancelar pedido
+
+## Menu
+Página inicial do aplicativo e procurar "Acompanhar Pedido" <br>
 
 <p align="center">
 <img width="427" alt="image" src="https://github.com/gabisbraz/GMG-READS/assets/96640975/f158936a-ad70-4037-8130-592bb7b9a9d7">
