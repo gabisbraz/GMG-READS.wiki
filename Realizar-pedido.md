@@ -1,4 +1,4 @@
-Nome - RA
+Gabriella S. Braz - 10402554
 ---
 ##### Protótipo do processo de negócio realizar pedido
 Inicialmente, o usuário acessa o app e começam a explorar as categorias ou usa a barra de pesquisa para encontrar o livro desejado. Uma vez encontrado, clica no livro e são levados à página de detalhes do mesmo, onde podem ler a sinopse, ver avaliações e decidir se realmente desejam comprá-lo. Com a decisão tomada, ele adiciona o livro ao carrinho de compras. 
