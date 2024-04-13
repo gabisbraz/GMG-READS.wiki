@@ -1,10 +1,9 @@
 **Giovana Liao - 10402264** <br>
 Protótipo do processo de negócio adicionar livro na estante
 
-## Expõe livros 
-Página inicial do aplicativo <br>
-A busca do livro é feita através da lupa na no canto superior direito da página inicial <br>
-![image](https://github.com/gabisbraz/GMG-READS/assets/103691965/95418521-b446-4849-81db-99ee63547c62)
+## Menu
+Página inicial do aplicativo e procurar livro livro <br>
+![image](https://github.com/gabisbraz/GMG-READS/assets/103691965/89631340-dfb8-4236-889f-2a918f771a42)
 
 ## Apresenta livro procurado
 É apresentada detalhes do livro procurado <br>
