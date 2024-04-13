@@ -33,6 +33,6 @@
 ## Cancelar pedido
 - Mostra o fluxo de ações que um cliente pode seguir para cancelar um pedido de livro que já foi feito. Isso envolve verificar o status do pedido, entrar em contato com o suporte ao cliente, solicitar o cancelamento e garantir o reembolso em crédito na loja.
 <p align="center">
-<![image](https://github.com/gabisbraz/GMG-READS/assets/65764506/923cf65c-e492-44be-8e1f-e8bb40192333)>
+<img width="455" alt="image" src="https://github.com/gabisbraz/GMG-READS/assets/96640975/6567e7c0-ccc7-43e9-858f-3708398f8766">
 </p>
 
