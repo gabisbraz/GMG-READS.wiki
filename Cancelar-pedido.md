@@ -9,6 +9,9 @@ Página inicial do aplicativo e procurar "Acompanhar Pedido" <br>
 <img width="427" alt="image" src="https://github.com/gabisbraz/GMG-READS/assets/96640975/f158936a-ad70-4037-8130-592bb7b9a9d7">
 </p>
 
+## Acompanhar Pedido
+Nessa página aparecerá os pedidos ativos e selecionamos o pedido a ser cancelado
+
 <p align="center">
 <img height="430" alt="image" src="https://github.com/gabisbraz/GMG-READS/assets/96640975/b9ecff67-55b7-4059-9df5-7c224f92b463">
 </p>
