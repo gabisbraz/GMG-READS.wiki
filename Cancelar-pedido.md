@@ -19,5 +19,5 @@ Selecionamos o pedido a ser cancelado. Confirmamos o cancelamento. Na próxima p
 ## Não é possível cancelar o pedido
 Não será possível cancelar o pedido se o produto já saiu para a entrega. Voltamos para a página de acompanhar o pedido.
 <p align="center">
-<img width="427" alt="image" src="https://github.com/gabisbraz/GMG-READS/assets/96640975/9000523e-0992-4612-b986-a4bc7e33841a">
+<img width="427" alt="image" src="https://github.com/gabisbraz/GMG-READS/assets/96640975/7719b74d-10ad-4046-8019-53c4a345d3ad">
 </p>
