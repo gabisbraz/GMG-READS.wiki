@@ -10,7 +10,7 @@ Menu do aplicativo, onde selecionamos o "Acompanhar Pedido". Nessa página, apar
 </p>
 
 ## Cancelar Pedido
-Selecionamos o pedido a ser cancelado. Confirmamos o cancelamento. Na próxima página aperece o status do pedido como cancelado e os créditos gerados, no valor do livro, que poderão ser usados na próxima compra.
+Selecionamos o pedido a ser cancelado. Confirmamos o cancelamento. Na próxima página aparece o status do pedido como cancelado e os créditos gerados, no valor do livro, que poderão ser usados na próxima compra.
 
 <p align="center">
 <img alt="image" src="https://github.com/gabisbraz/GMG-READS/assets/96640975/b9ecff67-55b7-4059-9df5-7c224f92b463">
