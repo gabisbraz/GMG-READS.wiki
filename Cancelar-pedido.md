@@ -3,7 +3,7 @@ Maria Julia de Pádua - 10400630
 Protótipo do processo de negócio cancelar pedido.
 
 ## Menu e Acompanhar Pedido
-Menu do aplicativo, onde selecionamos o "Acompanhar Pedido". Nessa página, aparece os pedidos ativos. <br>
+Menu do aplicativo, onde selecionamos o "Acompanhar Pedido". Nessa página, aparecem os pedidos ativos. <br>
 
 <p align="center">
 <img alt="image" src="https://github.com/gabisbraz/GMG-READS/assets/96640975/f158936a-ad70-4037-8130-592bb7b9a9d7">
